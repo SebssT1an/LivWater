@@ -1,0 +1,825 @@
+/* ==========================================================================
+   HOJA DE ESTILOS UNIFICADA - LIVWATER (V1 + V2 + V3)
+   ========================================================================== */
+
+* { 
+  box-sizing: border-box; 
+}
+
+body { 
+  margin: 0; 
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; 
+  color: #1e293b;
+  background: #f0f9ff;
+  line-height: 1.65; 
+}
+
+h1, h2, h3 { 
+  line-height: 1.2; 
+  color: #0f172a; 
+}
+
+h1 { font-size: 2.7rem; margin: 0 0 1rem; }
+h2 { font-size: 2rem; margin-top: 0; }
+h3 { font-size: 1.2rem; }
+
+a { 
+  color: #0284c7; 
+  text-underline-offset: 4px; 
+}
+
+a:hover { 
+  color: #0369a1; 
+}
+
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { 
+  outline: 3px solid #0284c7; 
+  outline-offset: 4px; 
+}
+
+img { 
+  max-width: 100%; 
+  height: auto; 
+  display: block; 
+}
+
+.contenedor { 
+  width: 92%; 
+  max-width: 1120px; 
+  margin: 0 auto; 
+}
+
+.seccion { 
+  padding: 3.5rem 0; 
+}
+
+.fondo { 
+  background: #e0f2fe; 
+}
+
+.etiqueta { 
+  font-weight: bold; 
+  color: #0284c7; 
+  font-size: .9rem; 
+  text-transform: uppercase; 
+  letter-spacing: .08em; 
+}
+
+.nota { 
+  font-size: .9rem; 
+  color: #475569; 
+}
+
+/* ==========================================================================
+   ENCABEZADO Y MENÚ DESPLEGABLE
+   ========================================================================== */
+.cabecera { 
+  background: #0284c7;
+  border-bottom: 1px solid #0369a1; 
+  position: sticky; 
+  top: 0; 
+  z-index: 100; 
+  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.25); 
+}
+
+.barra { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  gap: 1rem; 
+  flex-wrap: wrap; 
+  padding: 0.8rem 0; 
+}
+
+.marca { 
+  display: flex; 
+  align-items: center; 
+  gap: .6rem; 
+  text-decoration: none; 
+  font-size: 1.4rem; 
+  font-weight: bold; 
+  color: #ffffff;
+}
+
+.menu { 
+  display: flex; 
+  flex-wrap: wrap; 
+  align-items: center; 
+  gap: .3rem; 
+  list-style: none; 
+  margin: 0; 
+  padding: 0; 
+}
+
+.menu a, summary { 
+  display: block; 
+  padding: .65rem .8rem; 
+  color: #ffffff;
+  font-weight: 600; 
+  cursor: pointer; 
+}
+
+.menu a { 
+  text-decoration: none; 
+}
+
+.menu a:hover, summary:hover { 
+  background: #0369a1;
+  color: #ffffff; 
+  border-radius: .4rem; 
+}
+
+section[id], main[id] { 
+  scroll-margin-top: 130px; 
+}
+
+.desplegable { 
+  position: relative; 
+}
+
+summary { 
+  list-style: revert; 
+}
+
+.submenu { 
+  position: absolute; 
+  top: 100%; 
+  left: 0; 
+  width: 230px; 
+  padding: .5rem; 
+  margin: .3rem 0 0; 
+  list-style: none; 
+  background: #ffffff; 
+  border: 1px solid #bae6fd; 
+  border-radius: .5rem; 
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); 
+  z-index: 10; 
+}
+
+.submenu a {
+  color: #0369a1;
+}
+
+.submenu a:hover {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+/* ==========================================================================
+   GRILLAS, HERO, TARJETAS Y GALERÍA
+   ========================================================================== */
+.dos-columnas { 
+  display: grid; 
+  grid-template-columns: repeat(2, minmax(0, 1fr)); 
+  gap: 2.5rem; 
+  align-items: center; 
+}
+
+.dos-columnas > * { 
+  min-width: 0; 
+}
+
+.hero { 
+  padding-top: 4rem; 
+  padding-bottom: 4rem; 
+}
+
+.hero h1 { 
+  font-weight: 800; 
+  font-size: clamp(2.2rem, 4.6vw, 3.4rem); 
+  letter-spacing: -.02em; 
+  color: #0f172a;
+}
+
+h2 { 
+  font-weight: 700; 
+  letter-spacing: -.01em; 
+}
+
+.foto { 
+  width: 100%; 
+  aspect-ratio: 4 / 3; 
+  object-fit: cover; 
+  border-radius: 1.5rem; 
+}
+
+.postal { 
+  background: #ffffff; 
+  padding: .8rem; 
+  border: 1px solid #bae6fd; 
+  border-radius: 1.5rem; 
+  box-shadow: 0 10px 25px rgba(2, 132, 199, 0.12); 
+}
+
+.postal figcaption { 
+  padding: .6rem .5rem .2rem; 
+  font-style: italic; 
+  color: #0369a1; 
+}
+
+.boton { 
+  display: inline-block; 
+  padding: .8rem 1.4rem; 
+  background: #0284c7; 
+  color: #ffffff; 
+  border: 0; 
+  border-radius: .5rem; 
+  font: inherit; 
+  font-weight: bold; 
+  text-decoration: none; 
+  cursor: pointer; 
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.boton:hover { 
+  background: #0369a1; 
+}
+
+.enlace { 
+  display: inline-block; 
+  margin: .8rem; 
+  font-weight: 600; 
+}
+
+.tarjetas { 
+  display: grid; 
+  grid-template-columns: repeat(3, minmax(0, 1fr)); 
+  gap: 1.25rem; 
+}
+
+.tarjeta { 
+  padding: 1.75rem; 
+  border: 1px solid #bae6fd; 
+  border-radius: .8rem; 
+  background: #ffffff; 
+  box-shadow: 0 4px 12px rgba(186, 230, 253, 0.3);
+}
+
+.tarjeta:nth-child(2) { 
+  background: #f0f9ff; 
+  border-color: #7dd3fc; 
+}
+
+.numero { 
+  color: #0284c7; 
+  font-weight: bold; 
+}
+
+.galeria { 
+  display: grid; 
+  grid-template-columns: repeat(2, minmax(0, 1fr)); 
+  gap: 1rem; 
+}
+
+figure { 
+  margin: 0; 
+}
+
+.galeria img { 
+  width: 100%; 
+  aspect-ratio: 3 / 2; 
+  object-fit: cover; 
+  border-radius: .6rem; 
+}
+
+figcaption { 
+  padding-top: .5rem; 
+  color: #475569; 
+  font-size: 0.95rem; 
+}
+
+blockquote { 
+  margin-left: 0; 
+  font-size: 1.25rem; 
+  border-left: 4px solid #0284c7; 
+  padding-left: 1rem; 
+  color: #0f172a; 
+}
+
+/* ==========================================================================
+   CONSULTOR DE PUNTOS, RECOMENDADOR Y ASISTENTE (V1 + V3)
+   ========================================================================== */
+.recomendador-barra {
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem;
+  background: #e0f2fe;
+  border: 1px solid #7dd3fc;
+  border-radius: .8rem;
+}
+
+.recomendador-barra label {
+  display: block;
+  margin-bottom: .4rem;
+  color: #0f172a;
+}
+
+.filtros-puntos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1.5rem;
+  background: #ffffff; 
+  border: 1px solid #bae6fd;
+  border-radius: .8rem;
+}
+
+.filtros-puntos label { 
+  display: block;
+  font-weight: bold; 
+  margin-bottom: .35rem;
+}
+
+.buscador-voz {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+}
+
+.boton-voz-busqueda {
+  padding: .75rem 1rem;
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #7dd3fc;
+  border-radius: .4rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.boton-voz-busqueda:hover {
+  background: #bae6fd;
+}
+
+.boton-voz-busqueda.escuchando {
+  background: #fee2e2;
+  color: #991b1b;
+  border-color: #f87171;
+}
+
+.mapa-puntos {
+  grid-column: 1 / -1;
+  margin: 1.25rem 0;
+  padding: 1rem;
+  background: #ffffff;
+  border: 1px solid #bae6fd;
+  border-radius: .8rem;
+}
+
+.mapa-puntos img {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  border-radius: .5rem;
+}
+
+.mapa-puntos figcaption {
+  margin-top: .5rem;
+  text-align: center;
+  color: #475569;
+}
+
+.boton[hidden],
+.mapa-puntos[hidden],
+.respuesta[hidden],
+#sin-resultados[hidden] {
+  display: none;
+}
+
+.resultados { 
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+#mostrar-mapa {
+  align-self: center;
+  justify-self: start;
+}
+
+.respuesta { 
+  padding: 1.25rem;
+  background: #ffffff;
+  border: 1px solid #bae6fd;
+  border-radius: .8rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.respuesta.recomendado {
+  border: 2px solid #0284c7;
+  background: #f0f9ff;
+}
+
+#sin-resultados {
+  grid-column: 1 / -1;
+  padding: 1rem;
+  background: #ffffff;
+  border: 1px solid #bae6fd;
+  border-radius: .8rem;
+}
+
+.asistente-caja {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background: #ffffff;
+  border: 1px solid #7dd3fc;
+  border-radius: .8rem;
+}
+
+.asistente-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+
+.asistente-opciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: .75rem 0;
+}
+
+.asistente-respuesta {
+  padding: .9rem;
+  background: #f0f9ff;
+  border-left: 4px solid #0284c7;
+  border-radius: .4rem;
+}
+
+/* ==========================================================================
+   FORMULARIO Y REPORTE MULTIMODAL HAI (V1)
+   ========================================================================== */
+.formulario { 
+  display: grid; 
+  gap: .8rem; 
+  background: #ffffff; 
+  border: 1px solid #bae6fd; 
+  padding: 1.75rem; 
+  border-radius: .8rem; 
+  box-shadow: 0 4px 16px rgba(2, 132, 199, 0.06);
+}
+
+.formulario > label { 
+  font-weight: bold; 
+  color: #0f172a; 
+}
+
+input[type="text"], input[type="email"], input[type="tel"], input[type="search"], select, textarea { 
+  width: 100%; 
+  min-width: 0; 
+  font: inherit; 
+  padding: .75rem; 
+  border: 1px solid #cbd5e1; 
+  border-radius: .4rem; 
+  background: #ffffff; 
+  color: #1e293b; 
+}
+
+input[type="text"]:focus, input[type="email"]:focus, input[type="tel"]:focus, input[type="search"]:focus, select:focus, textarea:focus {
+  border-color: #0284c7;
+}
+
+input[type="radio"], input[type="checkbox"] { 
+  accent-color: #0284c7; 
+}
+
+textarea { 
+  resize: vertical; 
+}
+
+.aviso-hai {
+  margin: 1rem 0;
+  padding: 0.9rem 1rem;
+  background: #ffffff;
+  border-left: 4px solid #0284c7;
+  border-radius: 0.5rem;
+  font-size: 0.92rem;
+  color: #1e293b;
+}
+
+.pasos-rapidos {
+  padding-left: 1.2rem;
+  color: #334155;
+}
+
+.pasos-rapidos li {
+  margin-bottom: 0.4rem;
+}
+
+.grupo-chips {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.grupo-chips legend {
+  font-weight: bold;
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+.chips-opciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  cursor: pointer;
+}
+
+.chip input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chip span {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border: 1.5px solid #7dd3fc;
+  border-radius: 999px;
+  background: #f0f9ff;
+  color: #0369a1;
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: all 0.15s ease;
+}
+
+.chip input:checked + span {
+  background: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+}
+
+.chip input:focus-visible + span {
+  outline: 3px solid #0284c7;
+  outline-offset: 2px;
+}
+
+.bloque-multimodal {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.cabecera-campo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cabecera-campo label {
+  font-weight: bold;
+  color: #0f172a;
+}
+
+.badge-estado {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.badge-estado.grabando {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-estado.error {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.controles-voz {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.boton-secundario {
+  padding: 0.55rem 1rem;
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1.5px solid #0284c7;
+  border-radius: 0.5rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.boton-secundario:hover {
+  background: #bae6fd;
+}
+
+.boton-secundario.activo {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+}
+
+.boton-texto {
+  background: transparent;
+  border: 0;
+  color: #0369a1;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0.3rem 0.5rem;
+}
+
+.boton-texto:hover {
+  color: #0f172a;
+}
+
+.ayuda-campo {
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.input-archivo {
+  padding: 0.55rem;
+  border: 1.5px dashed #7dd3fc;
+  border-radius: 0.5rem;
+  background: #f0f9ff;
+  font: inherit;
+  font-size: 0.92rem;
+}
+
+.preview-imagen {
+  margin-top: 0.4rem;
+  padding: 0.6rem;
+  border: 1px solid #bae6fd;
+  border-radius: 0.6rem;
+  background: #f8fafc;
+}
+
+.preview-imagen img {
+  max-height: 180px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 0.4rem;
+}
+
+.preview-acciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.4rem;
+}
+
+.datos-opcionales {
+  border: 1px solid #bae6fd;
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.9rem;
+  background: #f8fafc;
+}
+
+.datos-opcionales summary {
+  color: #0369a1;
+  font-size: 0.92rem;
+  padding: 0.2rem 0;
+}
+
+.datos-opcionales summary:hover {
+  background: transparent;
+  color: #0284c7;
+}
+
+.campos-opcionales {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+
+.campos-opcionales label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.confirmacion-simulacion {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+}
+
+.confirmacion-simulacion input {
+  margin-top: 0.25rem;
+}
+
+.acciones-formulario {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+/* ==========================================================================
+   MULTIMEDIA, PIE DE PÁGINA Y ACCESIBILIDAD
+   ========================================================================== */
+.video { 
+  width: 100%; 
+  aspect-ratio: 16 / 9; 
+  border: 0; 
+  display: block; 
+  border-radius: .8rem; 
+}
+
+.confirmacion { 
+  max-width: 760px; 
+  margin: 0 auto; 
+}
+
+.pie { 
+  background: #0f172a; 
+  color: #f1f5f9; 
+  padding: 2.5rem 0; 
+  border-top: 4px solid #0284c7;
+}
+
+.pie a { 
+  color: #38bdf8; 
+}
+
+.pie a:hover { 
+  color: #7dd3fc; 
+}
+
+.redes { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 1.2rem; 
+}
+
+.redes a { 
+  display: inline-flex; 
+  align-items: center; 
+  gap: .5rem; 
+  text-decoration: none; 
+}
+
+.redes img { 
+  filter: invert(1); 
+}
+
+.saltar { 
+  position: absolute; 
+  left: -9999px; 
+}
+
+.saltar:focus { 
+  left: 1rem; 
+  top: 1rem; 
+  padding: 1rem; 
+  background: #ffffff; 
+  z-index: 20; 
+}
+
+/* ==========================================================================
+   MEDIA QUERIES (TABLET Y CELULAR)
+   ========================================================================== */
+@media (max-width: 900px) {
+  .barra { gap: .4rem; }
+  .tarjetas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  h1 { font-size: 2.2rem; }
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.9rem; }
+  h2 { font-size: 1.6rem; }
+  .dos-columnas, .tarjetas, .galeria { grid-template-columns: 1fr; }
+  .dos-columnas { gap: 1.5rem; }
+  .hero, .seccion { padding-top: 2.2rem; padding-bottom: 2.2rem; }
+  .barra nav { width: 100%; }
+  .menu { flex-direction: row; flex-wrap: wrap; gap: 0; }
+  .menu a, summary { padding: .45rem .55rem; font-size: .95rem; }
+  
+  .submenu { 
+    left: auto; 
+    right: 0; 
+    width: 205px; 
+    max-width: 85vw; 
+    max-height: 55vh; 
+    overflow-y: auto; 
+  }
+  
+  section[id], main[id] { scroll-margin-top: 190px; }
+  .enlace { margin-left: 0; }
+  .formulario, .filtros-puntos { padding: 1rem; }
+  .filtros-puntos { grid-template-columns: 1fr; }
+  
+  .barra { padding: .6rem 0; }
+  .marca { font-size: 1.2rem; }
+  .marca img { width: 30px; height: 30px; }
+}

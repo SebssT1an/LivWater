@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | LIVWater</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+  <script src="js/consulta-puntos.js" defer></script>
+  <script src="js/reporte-multimodal.js" defer></script>
+  <script src="js/jsvoice-search.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<!-- ENCABEZADO CON NAVEGACIÓN Y DESPLEGABLE -->
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" href="index.html">
+      <img src="iconos/Liwatericon.png" alt="Logotipo de LIVWater" width="42" height="42">LIVWater
+    </a>
+    <nav aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li>
+          <details class="desplegable">
+            <summary>Resolver</summary>
+            <ul class="submenu">
+              <li><a href="index.html#servicios">Servicios</a></li>
+              <li><a href="index.html#proyectos">Proyectos</a></li>
+              <li><a href="index.html#orientador">Consultar Puntos</a></li>
+              <li><a href="index.html#contacto">Reportar Fuga</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="recursos.html">Video y guía</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <!-- SECCIÓN HERO (PRESENTACIÓN) -->
+  <section id="inicio" class="hero contenedor dos-columnas" aria-labelledby="titulo">
+    <div>
+      <p class="etiqueta">ODS 6 · Agua limpia y saneamiento</p>
+      <h1 id="titulo">Innovación para un<br>acceso universal y limpio</h1>
+      <p>Presentamos iniciativas digitales e innovadoras orientadas a promover el uso responsable, la conservación del agua y la gestión sostenible en hogares y comunidades.</p>
+      <a class="boton" href="#orientador">Consultar Puntos Hídricos</a>
+      <a class="enlace" href="recursos.html">Conocer la iniciativa</a>
+      <p class="nota">Plataforma digital para la gestión comunitaria del agua.</p>
+    </div>
+    <figure class="postal">
+      <img class="foto" src="imagenes/lugaracopio.jpg" alt="Conservación y uso responsable del agua" width="1000" height="667">
+      <figcaption>Garantizando un acceso seguro para las futuras generaciones.</figcaption>
+    </figure>
+  </section>
+
+  <!-- SECCIÓN QUIÉNES SOMOS -->
+  <section id="nosotros" class="seccion fondo">
+    <div class="contenedor dos-columnas">
+      <img class="foto" src="imagenes/feria.jpg" alt="Equipo de la organización LIVWater" width="1000" height="667" loading="lazy">
+      <div>
+        <p class="etiqueta">Sobre nosotros</p>
+        <h2>Gestión sostenible, participativa y democrática</h2>
+        <p>Somos una iniciativa comprometida con la gestión sostenible de los recursos hídricos, promoviendo el uso responsable y la conservación del agua en hogares, campos universitarios y comunidades.</p>
+        
+        <h3>Nuestra misión</h3>
+        <p>Impulsar herramientas digitales accesibles e inclusivas que permitan a ciudadanos y gestores hídricos monitorear, conservar y reducir el desperdicio de agua potable en su vida cotidiana y entorno comunitario.</p>
+        
+        <h3>Nuestra visión</h3>
+        <p>Ser la plataforma digital referente en América Latina para la gestión transparente y comunitaria del agua, garantizando un acceso seguro, equitativo y sin barreras físicas o tecnológicas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN SERVICIOS -->
+  <section id="servicios" class="seccion contenedor">
+    <p class="etiqueta">Nuestras soluciones</p>
+    <h2>Servicios para la comunidad</h2>
+    <div class="tarjetas">
+      <article class="tarjeta">
+        <span class="numero">01 / Mapeo</span>
+        <h3>Localización de Puntos Hídricos</h3>
+        <p>Geolocalización en tiempo real de fuentes de agua potable, dispensadores y puntos de abastecimiento seguro con filtros de búsqueda avanzados.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="numero">02 / Reporte</span>
+        <h3>Reporte Ciudadano de Fugas</h3>
+        <p>Plataforma colaborativa para notificar caños defectuosos y desbordes de tanques, reduciendo pérdidas físicas y sobrecostos.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="numero">03 / Offline</span>
+        <h3>Monitoreo en Modo Offline</h3>
+        <p>Autonomía técnica para recopilar y consultar datos sobre fuentes de agua en zonas con conectividad limitada.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PROYECTOS -->
+  <section id="proyectos" class="seccion fondo">
+    <div class="contenedor">
+      <p class="etiqueta">Iniciativas en curso</p>
+      <h2>Proyectos destacados</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Mapeo de Puntos Hídricos Seguros</h3>
+          <p>Desarrollo de herramientas de búsqueda e identificación del estado operacional de infraestructuras comunitarias para garantizar agua apta para el consumo.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Reducción del Desperdicio Doméstico</h3>
+          <p>Mecanismos de sensibilización y control ciudadano para prevenir fugas invisibles por goteo y descuidos en viviendas y vecindarios.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Accesibilidad e Interfaz Inclusiva</h3>
+          <p>Diseño de software adaptativo con modo oscuro para trabajo nocturno, indicaciones por voz y cumplimiento de las normas WCAG 2.1.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN INTERACTIVA: CONSULTA, RECOMENDADOR Y ASISTENTE (V1 + V3) -->
+  <section id="orientador" class="seccion contenedor">
+    <p class="etiqueta">HU · Consulta interactiva de puntos hídricos</p>
+    <h2>Consulta de puntos hídricos</h2>
+    <p>Busca por nombre, ubicación o estado, filtra por tipo de punto o usa el recomendador inteligente según tu necesidad.</p>
+
+    <!-- Recomendador según necesidad (V3) -->
+    <div class="recomendador-barra">
+      <label for="preferencia-usuario"><strong>Recomendación rápida según tu necesidad:</strong></label>
+      <select id="preferencia-usuario">
+        <option value="ninguna">Sin filtro inteligente (ver todos)</option>
+        <option value="consumo">Necesito agua potable lista para tomar</option>
+        <option value="reserva">Busco abastecimiento comunitario / tanque</option>
+        <option value="incidencia">Quiero revisar o reportar fugas</option>
+      </select>
+      <p id="motivo-recomendacion" class="nota" aria-live="polite"></p>
+    </div>
+
+    <!-- Buscador por texto/voz y categoría (V1 + V3) -->
+    <div class="filtros-puntos">
+      <div>
+        <label for="buscar-punto">Buscar puntos</label>
+        <div class="buscador-voz">
+          <input id="buscar-punto" type="search" placeholder="Ej.: Campus Central, fuga, operativo" autocomplete="off">
+          <button id="btn-voz-busqueda" class="boton-voz-busqueda" type="button" aria-pressed="false" aria-label="Buscar punto por voz">🎤 Dictar</button>
+        </div>
+        <p id="estado-voz-busqueda" class="nota" aria-live="polite">Puedes escribir o dictar por voz tu búsqueda.</p>
+      </div>
+      <div>
+        <label for="filtro-categoria">Categoría</label>
+        <select id="filtro-categoria">
+          <option value="todos">Todas las categorías</option>
+          <option value="dispensador">Dispensadores públicos</option>
+          <option value="tanque">Tanques comunitarios</option>
+          <option value="red">Red de riego y fugas</option>
+        </select>
+      </div>
+    </div>
+
+    <p id="estado-consulta" class="nota" aria-live="polite">Mostrando 3 puntos de demostración.</p>
+    <div id="resultados-puntos" class="resultados" aria-label="Resultados de puntos hídricos">
+      <article class="respuesta" data-categoria="dispensador">
+        <p class="etiqueta">Punto HD-01 · Dispensador público</p>
+        <h3>Dispensador Campus Central</h3>
+        <p>Ubicación: Campus Central.</p>
+        <p>Estado: <strong>Operativo y filtrado</strong>. Agua potable con control bacteriológico al día; ubicación limpia y accesible.</p>
+      </article>
+      <button id="mostrar-mapa" class="boton" type="button" aria-controls="mapa-puntos" aria-expanded="false" hidden>Ver mapa de dispensadores</button>
+      <figure id="mapa-puntos" class="mapa-puntos" hidden>
+        <img src="imagenes/mapa.png" alt="Mapa ilustrativo con tres marcadores de ubicaciones de puntos hídricos" loading="lazy">
+        <figcaption>Mapa ilustrativo de ubicaciones de puntos hídricos.</figcaption>
+      </figure>
+      <article class="respuesta" data-categoria="tanque">
+        <p class="etiqueta">Punto HD-02 · Tanque comunitario</p>
+        <h3>Tanque Comunitario Sector 3</h3>
+        <p>Ubicación: Sector 3.</p>
+        <p>Estado: <strong>Abastecido al 85 %</strong>. Mantenimiento programado para fin de mes. Agua no tratada: hervir antes de consumir.</p>
+      </article>
+      <article class="respuesta" data-categoria="red">
+        <p class="etiqueta">Punto HD-03 · Red de riego y fugas</p>
+        <h3>Reporte de Incidencia en Red</h3>
+        <p>Ubicación: zona vecinal.</p>
+        <p>Estado: <strong>Fuga menor detectada</strong>. Incidencia registrada; cuadrilla notificada para reparación.</p>
+        <a class="boton" href="#contacto">Reportar una incidencia</a>
+      </article>
+      <p id="sin-resultados" class="nota" hidden>No se encontraron puntos con esos criterios. Prueba otra búsqueda o categoría.</p>
+    </div>
+    <p class="nota">Información de demostración; no corresponde a datos en tiempo real.</p>
+
+    <!-- Asistente de orientación hídrica (V3) -->
+    <aside class="asistente-caja" aria-label="Asistente de orientación LIVWater">
+      <div class="asistente-cabecera">
+        <strong>Asistente de orientación LIVWater</strong>
+        <button id="limpiar-asistente" class="boton-voz-busqueda" type="button">Reiniciar guía</button>
+      </div>
+      <p class="nota">Selecciona una duda frecuente para orientarte paso a paso (respuestas simuladas):</p>
+      <div class="asistente-opciones">
+        <button class="boton-voz-busqueda btn-pregunta" type="button" data-tema="beber">¿Qué agua es segura para beber?</button>
+        <button class="boton-voz-busqueda btn-pregunta" type="button" data-tema="hervir">¿Por qué debo hervir el agua de HD-02?</button>
+        <button class="boton-voz-busqueda btn-pregunta" type="button" data-tema="fuga">¿Cómo reporto una fuga rápido?</button>
+      </div>
+      <div id="respuesta-asistente" class="asistente-respuesta" aria-live="polite">
+        Elige una consulta arriba y te indicaré qué hacer en la plataforma.
+      </div>
+    </aside>
+  </section>
+
+  <!-- SECCIÓN GALERÍA -->
+  <section id="galeria" class="seccion fondo">
+    <div class="contenedor">
+      <p class="etiqueta">Investigación y prototipado</p>
+      <h2>Galería del proyecto</h2>
+      <p>Explora el diseño de nuestras interfaces móviles y las actividades de investigación con comunidades y estudiantes.</p>
+      <div class="galeria">
+        <figure>
+          <img src="imagenes/galeria1.png" alt="Prototipo de interfaz móvil LIVWater" width="1000" height="667" loading="lazy">
+          <figcaption>Prototipado de flujos interactivos</figcaption>
+        </figure>
+        <figure>
+          <img src="imagenes/galeria2.png" alt="Sesión de investigación con usuarios" width="1000" height="667" loading="lazy">
+          <figcaption>Trabajo de campo e investigación</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN TESTIMONIOS -->
+  <section id="testimonios" class="seccion contenedor">
+    <p class="etiqueta">Experiencias y conciencia</p>
+    <h2>Testimonios de la comunidad</h2>
+    <div class="tarjetas">
+      <blockquote class="tarjeta">
+        <p>"En mi hogar la mayoría ahorramos agua. Decidimos cambiar un caño que goteaba en el tercer piso porque sabíamos que gota a gota el recurso se pierde."</p>
+        <cite>— Anderson Gutiérrez (Estudiante de Ingeniería)</cite>
+      </blockquote>
+      <blockquote class="tarjeta">
+        <p>"Llevo siempre mi termo a la universidad y consumo toda el agua para no desperdiciar nada. Me motiva cuidar el recurso."</p>
+        <cite>— Andrés Láz (Estudiante de Arquitectura)</cite>
+      </blockquote>
+      <blockquote class="tarjeta">
+        <p>"A mayor desperdicio el monto del recibo aumenta, por eso evito dejar correr el agua al lavar vajillas o asearme."</p>
+        <cite>— Esteban Quito (Estudiante de Software)</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- SECCIÓN REPORTE MULTIMODAL HAI (V1) -->
+  <section id="contacto" class="seccion fondo" aria-labelledby="titulo-reporte">
+    <div class="contenedor dos-columnas">
+      <div>
+        <p class="etiqueta">HU · Reporte rápido e interfaz multimodal</p>
+        <h2 id="titulo-reporte">Reporta una incidencia por voz o imagen</h2>
+        <p>Registra una fuga de agua, caño defectuoso o consulta en segundos dictando con tu voz y adjuntando una foto desde tu celular.</p>
+
+        <div class="aviso-hai" role="note">
+          <strong>Transparencia del sistema:</strong> El dictado utiliza el reconocimiento de voz nativo de tu navegador y la imagen se procesa localmente en tu dispositivo. <em>Este envío es una simulación académica y no transmite datos a servidores externos.</em>
+        </div>
+
+        <ul class="pasos-rapidos">
+          <li><strong>1. Dicta o escribe:</strong> Presiona el micrófono y describe qué ocurre y dónde.</li>
+          <li><strong>2. Adjunta evidencia:</strong> Toma o sube una foto de la fuga (opcional).</li>
+          <li><strong>3. Revisa y confirma:</strong> Verifica el texto generado antes de enviar.</li>
+        </ul>
+      </div>
+
+      <form id="form-reporte-multimodal" action="confirmacion.html" method="get" class="formulario">
+        <fieldset class="grupo-chips">
+          <legend>Tipo de incidencia</legend>
+          <div class="chips-opciones">
+            <label class="chip">
+              <input type="radio" name="tipo_reporte" value="Reportar fuga de agua" checked required>
+              <span>Fuga de agua</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="tipo_reporte" value="Consultar punto hídrico">
+              <span>Punto hídrico</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="tipo_reporte" value="Unirse como voluntario">
+              <span>Voluntariado</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Reconocimiento de Voz (Web Speech API) -->
+        <div class="bloque-multimodal">
+          <div class="cabecera-campo">
+            <label for="detalle">Descripción de la incidencia *</label>
+            <span id="estado-voz" class="badge-estado" aria-live="polite">Voz lista</span>
+          </div>
+
+          <div class="controles-voz">
+            <button type="button" id="btn-voz" class="boton-secundario" aria-pressed="false">
+              🎙️ Dictar por voz
+            </button>
+            <button type="button" id="btn-regrabar" class="boton-texto" hidden>
+              ↺ Regrabar
+            </button>
+            <button type="button" id="btn-limpiar-texto" class="boton-texto" hidden>
+              ✕ Limpiar
+            </button>
+          </div>
+
+          <textarea
+            id="detalle"
+            name="detalle"
+            required
+            minlength="8"
+            maxlength="240"
+            rows="3"
+            placeholder="Ej.: Fuga en el caño del segundo piso del pabellón B, goteo constante..."
+          ></textarea>
+          <small class="ayuda-campo">Puedes editar libremente el texto transcrito antes de enviarlo.</small>
+        </div>
+
+        <!-- Captura y Previsualización de Imagen -->
+        <div class="bloque-multimodal">
+          <label for="foto-incidencia">Evidencia fotográfica (opcional)</label>
+          <input
+            id="foto-incidencia"
+            type="file"
+            accept="image/*"
+            capture="environment"
+            class="input-archivo"
+          >
+          <div id="contenedor-preview" class="preview-imagen" hidden>
+            <img id="img-preview" src="" alt="Vista previa de la incidencia capturada">
+            <div class="preview-acciones">
+              <span id="nombre-archivo" class="nota"></span>
+              <button type="button" id="btn-quitar-foto" class="boton-texto">Quitar foto</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Datos de contacto opcionales -->
+        <details class="datos-opcionales">
+          <summary>Agregar datos de contacto para seguimiento (opcional)</summary>
+          <div class="campos-opcionales">
+            <label for="nombre">Nombre o alias</label>
+            <input id="nombre" name="nombre" type="text" maxlength="60" placeholder="Ejemplo: Ana" autocomplete="off">
+
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" placeholder="ejemplo@gmail.com" autocomplete="off">
+          </div>
+        </details>
+
+        <!-- Consentimiento explícito -->
+        <div class="confirmacion-simulacion">
+          <input id="acepto" type="checkbox" required>
+          <label for="acepto">Confirmo que revisé la información y entiendo que es una simulación.</label>
+        </div>
+
+        <div class="acciones-formulario">
+          <button type="submit" class="boton">Enviar reporte rápido</button>
+          <button type="reset" id="btn-reset-todo" class="boton-texto">Restablecer todo</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- SECCIÓN VIDEO CONTEXTO ODS 6 -->
+  <section class="seccion contenedor" aria-labelledby="video-titulo">
+    <p class="etiqueta">El contexto de nuestra propuesta</p>
+    <h2>Una comunidad que cuida y gestiona el agua de forma sostenible</h2>
+    <div class="dos-columnas">
+      <div>
+        <iframe
+          class="video"
+          src="https://www.youtube.com/embed/gQBJfYlDOvA"
+          title="Objetivos de Desarrollo Sostenible"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+        <p class="nota">Video general sobre los ODS de UNESCO en español como marco de referencia para LIVWater.</p>
+        <p><a href="https://www.youtube.com/watch?v=MCKH5xk8X-g" target="_blank" rel="noopener noreferrer">Abrir el video en YouTube</a> si no se reproduce aquí.</p>
+      </div>
+      <div>
+        <h2 id="video-titulo">Del ODS 6 a la red de cuidado hídrico</h2>
+        <p>Usamos el ODS 6 como punto de partida para proponer herramientas digitales de acceso universal, monitoreo y reporte de incidentes en el agua.</p>
+        <ol>
+          <li>Consulta el estado de puntos hídricos.</li>
+          <li>Reporta fugas o incidencias vecinales.</li>
+          <li>Observa el flujo de respuesta simulada.</li>
+        </ol>
+        <a class="boton" href="#orientador">Probar el recorrido</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- PIE DE PÁGINA -->
+<footer class="pie">
+  <div class="contenedor">
+    <p><strong>LIVWater</strong> · Innovación para acceso universal y limpio</p>
+    <p>Contacto: contacto@ejemplo.org | Ubicación: Lima, Perú | Horario: Lun-Vie 8:00 a.m. - 6:00 p.m.</p>
+    <nav class="redes" aria-label="Redes sociales de la organización">
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/facebook.svg" alt="" width="24" height="24">Facebook</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/instagram.svg" alt="" width="24" height="24">Instagram</a>
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/youtube.svg" alt="" width="24" height="24">YouTube</a>
+    </nav>
+    <p>© 2026 LIVWater · Todos los derechos reservados · <a href="FUENTES.txt">Créditos de recursos</a></p>
+  </div>
+</footer>
+</body>
+</html>
